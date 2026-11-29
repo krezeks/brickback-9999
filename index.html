@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>BrickBack 9999</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="handheld" id="handheld">
+    <header class="brand">
+      <span class="brand-name">BRICKBACK</span>
+      <span class="brand-num">9999 <small>in 1</small></span>
+    </header>
+
+    <section class="screen-bezel">
+      <div class="screen">
+        <div class="lcd-wrap">
+          <div class="lcd" id="lcd" aria-label="Game screen" role="img"></div>
+        </div>
+        <aside class="side" aria-label="Game info">
+          <div class="panel"><span class="panel-label">GAME</span><span class="panel-value panel-game" id="hud-game">MENU</span></div>
+          <div class="panel"><span class="panel-label">SCORE</span><span class="panel-value" id="hud-score">0</span></div>
+          <div class="panel"><span class="panel-label">HI-SCORE</span><span class="panel-value" id="hud-high">0</span></div>
+          <div class="panel"><span class="panel-label">SPEED</span><span class="panel-value" id="hud-speed">1</span></div>
+          <div class="panel"><span class="panel-label">LEVEL</span><span class="panel-value" id="hud-level">1</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Controls">
+      <div class="dpad">
+        <button type="button" class="btn btn-dir btn-up" data-btn="up" aria-label="Up">&#9650;</button>
+        <button type="button" class="btn btn-dir btn-left" data-btn="left" aria-label="Left">&#9664;</button>
+        <button type="button" class="btn btn-dir btn-right" data-btn="right" aria-label="Right">&#9654;</button>
+        <button type="button" class="btn btn-dir btn-down" data-btn="down" aria-label="Down">&#9660;</button>
+      </div>
+
+      <div class="middle">
+        <button type="button" class="btn btn-small" data-btn="start" aria-label="Start / Pause">START<br>PAUSE</button>
+        <button type="button" class="btn btn-small" data-btn="sound" aria-label="Sound">SOUND</button>
+        <button type="button" class="btn btn-small" data-btn="menu" aria-label="Reset / Menu">RESET<br>MENU</button>
+      </div>
+
+      <div class="action">
+        <button type="button" class="btn btn-action" data-btn="rotate" aria-label="Rotate / Action">ROTATE<br>ACTION</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

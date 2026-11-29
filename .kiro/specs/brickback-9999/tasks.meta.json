@@ -1,0 +1,183 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold the static app and handheld shell": [
+      {
+        "executionId": "aa78784c-8f49-4920-9e25-47032a5dd270",
+        "chatSessionId": "sess_fd86c9ae-064e-4602-bc35-a959ee2d5a43",
+        "timestamp": 1795960349575
+      },
+      {
+        "executionId": "aa78784c-8f49-4920-9e25-47032a5dd270",
+        "chatSessionId": "sess_fd86c9ae-064e-4602-bc35-a959ee2d5a43",
+        "timestamp": 1795960393259
+      }
+    ],
+    "2. Implement the framebuffer and LCD renderer": [
+      {
+        "executionId": "022224d8-41f3-48e1-91e6-b34ebd12168c",
+        "chatSessionId": "sess_258c8cd6-73ea-4bc8-be0d-e1b01e2d01d1",
+        "timestamp": 1795960471834
+      },
+      {
+        "executionId": "022224d8-41f3-48e1-91e6-b34ebd12168c",
+        "chatSessionId": "sess_258c8cd6-73ea-4bc8-be0d-e1b01e2d01d1",
+        "timestamp": 1795960510921
+      }
+    ],
+    "3. Implement the game loop and shell state machine": [
+      {
+        "executionId": "bfabbe74-6577-4ff3-ada9-34c8d0e681a0",
+        "chatSessionId": "sess_e5baae9b-7b86-461e-96f1-4facc1b3228d",
+        "timestamp": 1795961595600
+      },
+      {
+        "executionId": "bfabbe74-6577-4ff3-ada9-34c8d0e681a0",
+        "chatSessionId": "sess_e5baae9b-7b86-461e-96f1-4facc1b3228d",
+        "timestamp": 1795961657006
+      },
+      {
+        "executionId": "85a72700-64c5-484c-9d17-3e4ccd685c92",
+        "chatSessionId": "sess_e5baae9b-7b86-461e-96f1-4facc1b3228d",
+        "timestamp": 1795962017770
+      },
+      {
+        "executionId": "85a72700-64c5-484c-9d17-3e4ccd685c92",
+        "chatSessionId": "sess_e5baae9b-7b86-461e-96f1-4facc1b3228d",
+        "timestamp": 1795962064515
+      }
+    ],
+    "4. Implement the input manager": [
+      {
+        "executionId": "23bf7c04-3be7-4df0-9980-19bf0ada499b",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962264847
+      },
+      {
+        "executionId": "23bf7c04-3be7-4df0-9980-19bf0ada499b",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962342478
+      }
+    ],
+    "5. Implement the WebAudio sound synth": [
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962375458
+      },
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962460989
+      }
+    ],
+    "6. Implement storage for high scores": [
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962463535
+      },
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962588213
+      }
+    ],
+    "7. Implement the pixel font and the game selection menu": [
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962590882
+      },
+      {
+        "executionId": "ab714d49-ed9a-4378-be07-6f80f8cfd279",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795962702624
+      }
+    ],
+    "8. Implement Falling Bricks": [
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963448265
+      },
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963530019
+      }
+    ],
+    "9. Implement Snake": [
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963532704
+      },
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963576109
+      }
+    ],
+    "10. Implement Racing": [
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963578783
+      },
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963631275
+      }
+    ],
+    "11. Implement Tank": [
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963635015
+      },
+      {
+        "executionId": "179efdb0-1dee-4b28-a1e1-10f63c3ebe64",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963721792
+      }
+    ],
+    "12. Wire pause, reset, and game-over flow for all games": [
+      {
+        "executionId": "c1b790e8-349d-4797-99d3-210ee06d484c",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795963941659
+      },
+      {
+        "executionId": "c1b790e8-349d-4797-99d3-210ee06d484c",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795964016967
+      }
+    ],
+    "13. Responsive and mobile polish": [
+      {
+        "executionId": "f2e126a6-299a-42ae-a00e-ce6cec02f989",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795964125537
+      },
+      {
+        "executionId": "f2e126a6-299a-42ae-a00e-ce6cec02f989",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795964153711
+      }
+    ],
+    "14. Final QA pass": [
+      {
+        "executionId": "f2e126a6-299a-42ae-a00e-ce6cec02f989",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795964154020
+      },
+      {
+        "executionId": "f2e126a6-299a-42ae-a00e-ce6cec02f989",
+        "chatSessionId": "sess_3ff34c17-fcf7-4763-9e50-b6ae5100af17",
+        "timestamp": 1795964337094
+      }
+    ]
+  }
+}
